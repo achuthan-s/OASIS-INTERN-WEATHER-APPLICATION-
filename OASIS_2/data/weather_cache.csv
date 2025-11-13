@@ -1,0 +1,6 @@
+city,country,temperature,feels_like,humidity,pressure,wind_speed,wind_direction,description,icon,visibility,units,timestamp
+Chennai,IN,29,34,83,1011,5.81,NNE,Mist,50n,3000,metric,2025-11-11T18:44:22.047097
+Kochi,IN,28,31,74,1011,4.87,NNW,Overcast Clouds,04n,10000,metric,2025-11-11T18:44:44.473781
+Avadi,IN,83,93,86,1012,9.22,NNE,Mist,50n,3000,imperial,2025-11-11T18:45:09.926659
+Avadi,IN,28,34,86,1012,4.12,NNE,Mist,50n,3000,metric,2025-11-11T18:45:16.711540
+Delhi,IN,26,26,29,1014,3.6,W,Haze,50d,1500,metric,2025-11-12T14:54:25.249051
